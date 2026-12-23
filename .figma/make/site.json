@@ -1,0 +1,10 @@
+{
+  "description": "An AI assistant for everyday users to chat, create content and code, summarize documents, and explore useful tools in one streamlined workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
